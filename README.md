@@ -25,12 +25,22 @@ A web application for booking meetings, with availability management and booking
 
 **📚 Polska Literatura — Mobile Application**
 
-A community platform for Polish literature enthusiasts, published on Google Play.
+A mobile application for the Polish literature community, independently developed and published on Google Play.
 
+I took the project through the entire development lifecycle — from initial concept and architecture to implementation, testing, deployment and public release. This end-to-end experience gave me a deeper understanding of how software products are designed, built, maintained and brought to real users.
+
+**Key Features:**
+- Extensive catalog of Polish books
+- Reading progress tracking and favorites
+- Reading clubs: create communities and join existing ones
+- Real-time chat and discussions
+- User authentication and profile management
+- Admin panel for managing users, books and reading clubs
+
+**Tech Stack:**
 - React Native, Expo, TypeScript
 - Zustand, Expo Router
 - Supabase, FastAPI, Python, Firebase
-- Book catalog, reading progress, favorites, reading clubs and real-time chat
 
 [Google Play](https://play.google.com/store/apps/details?id=com.polishliterature.app) · [GitHub Repository](https://github.com/Aleksandra-korza/polska-literatura)
 
